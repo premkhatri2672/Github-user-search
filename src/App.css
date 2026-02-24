@@ -1,0 +1,162 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+
+.bg {
+  background-color: black;
+  background-image: url("/vid.webp");
+  background-repeat: repeat;
+  background-size: 60px 60px;
+  min-height: 100vh;
+  width: 100%;
+}
+.container {
+  background: transparent;
+  padding: 30px;
+  border-radius: 12px;
+  width: 1200px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.199);
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #00ff33ec;
+  border:  2px solid#ff0000;
+   border-radius: 50px;
+   box-shadow: #ff0000 20px 20px 80px 20px;
+   font-size: clamp(1.5rem, 5vw, 3rem);
+   display: inline-block;
+   width: fit-content;
+   margin-left: auto;
+   margin-right: auto;
+}
+
+.search-box {
+  display: flex;
+  gap: 100px;
+  margin: 120px 490px;
+  border: 3px solid#25fa04;
+ 
+}
+
+.search-box input {
+  flex: 0;
+  padding: 18px 20px;
+}
+
+.search-box button {
+  padding: 18px 35px;
+  cursor: pointer;
+  background: #ff0000;
+  color: rgb(42, 236, 12);
+  border: none;
+}
+
+.card img {
+  width: 120px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 15px 0;
+  color: #ff0000;
+}
+
+.stats div {
+  text-align: center;
+  color: #ff0a0a;
+}
+
+a {
+  text-decoration: none;
+  color: rgb(255, 0, 0);
+  background: #27d93c;
+  padding: 8px 15px;
+  border-radius: 6px;
+  font-size: 20px;
+
+}
+
+.error {
+  color: red;
+}
+.loader {
+  border: 5px solid #25fa04;
+  border-top: 5px solid #c43b09;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  margin: 20px auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.repo-section {
+  margin-top: 25px;
+  color: #ff0000;
+}
+
+.repo-link {
+  display:grid;
+  margin: 15px 0;
+  color: #00ff1e;
+  background-color: transparent;
+}
+.bg {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow-y: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+.bg-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: white;
+}
+.bg-content h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+.bg-content h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+.bg-content button {
+  padding: 12px 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  background: #ff9100;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+.card{
+  background-color: #000000e0;
+}
